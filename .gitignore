@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+myenv/
+
+# Dataset
+data/
+
+# Trained models
+*.pth
+
+# Environment variables
+.env
